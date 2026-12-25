@@ -1,0 +1,5 @@
+# 依赖清单
+openai>=1.30.0        # DeepSeek 用 OpenAI 兼容接口
+pyyaml>=6.0
+python-dotenv>=1.0.0
+flask>=3.0.0          # Web 面板

@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+assistant/data/*
+!assistant/data/memory/
+!assistant/data/eval/
+!assistant/data/notes/
+!assistant/data/trajectory/
+!assistant/data/mail/

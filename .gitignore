@@ -1,0 +1,25 @@
+# ===== 敏感信息（绝对不能上传）=====
+.env
+*.env
+
+# ===== Python 缓存 =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ===== 运行时数据（个人隐私 + 测试产物）=====
+assistant/data/notes/*
+assistant/data/trajectory/*
+assistant/data/memory/transactions.json
+assistant/data/memory/index.json
+assistant/data/memory/skills/*
+assistant/data/memory/system_prompt.md
+
+# 但保留目录结构和示例模板
+!assistant/data/notes/.gitkeep
+!assistant/data/eval/
+
+# ===== 其他 =====
+.DS_Store
+Thumbs.db
