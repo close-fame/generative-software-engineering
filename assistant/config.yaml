@@ -1,5 +1,5 @@
 # ============ 生成式软件工程 · 个人助手 ============
-# 配置文件：敏感信息（API key、邮箱授权码）请放到 .env，不要写在这里
+
 
 project:
   name: "会成长的个人助手"
@@ -10,16 +10,15 @@ model:
   provider: "deepseek"
   base_url: "https://api.deepseek.com"
   model: "deepseek-flash"
-  # api_key 从环境变量 DEEPSEEK_API_KEY 读取
-  # 注：旧模型名 deepseek-chat 已于 2026-07-24 停用，现用 deepseek-flash
 
-# ---- 邮箱（QQ 邮箱）----
+
+# ---- 邮箱----
 mail:
-  imap_host: "imap.qq.com"
+  imap_host: "imap.com"
   imap_port: 993
-  smtp_host: "smtp.qq.com"
+  smtp_host: "smtpcom"
   smtp_port: 465
-  # account / auth_code 从环境变量 QQMAIL_ACCOUNT / QQMAIL_AUTH_CODE 读取
+  
 
 # ---- Lab2 算力换智力 ----
 effort:
